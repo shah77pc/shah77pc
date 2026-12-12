@@ -1,7 +1,7 @@
 <div>
 <img src="assets/resume.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left">
 <img src="assets/profile-project-intro.png" alt="RODRADIO MT6 project overview" width="1200" align="left">
-<img src="assets/flutter-mt6-connect.png" alt="Actual Flutter MT6 Connect broker screen with large amber 6" width="1200" align="left">
+<img src="assets/flutter-mt6-connect.png" alt="Transparent MT6 Connect broker layout with large amber 6" width="1200" align="left">
 <img src="assets/profile-capabilities-1.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left">
 <img src="assets/profile-capabilities-2.png" alt="RODRADIO MT6 capabilities 2 of 4" width="1200" align="left">
 <img src="assets/profile-capabilities-3.png" alt="RODRADIO MT6 capabilities 3 of 4" width="1200" align="left">
