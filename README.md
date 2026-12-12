@@ -1,13 +1,78 @@
-<div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/resume-flow.png"><img src="assets/resume-flow.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-intro-flow.png"><img src="assets/project-intro-flow.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/login-flow.png"><img src="assets/login-flow.png" alt="Transparent MT6 Connect broker layout with large amber 6" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-1-flow.png"><img src="assets/capabilities-1-flow.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-2-flow.png"><img src="assets/capabilities-2-flow.png" alt="RODRADIO MT6 capabilities 2 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-3-flow.png"><img src="assets/capabilities-3-flow.png" alt="RODRADIO MT6 capabilities 3 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-4-flow.png"><img src="assets/capabilities-4-flow.png" alt="RODRADIO MT6 capabilities 4 of 4" width="1200" align="left"></picture>
-<br clear="all">
-</div>
+# Shahryar Yeganeh Hajahmadi
+
+**Python · MQL5 · SQL · Data analysis**
+
+818-800-8983 · rodforall77@gmail.com
+
+## Profile
+
+Freelance programmer with experience building Python applications and automation scripts, processing data, gathering information for market research, and developing MQL5 trading tools. Skilled in debugging, requirements analysis, and technical problem solving.
+
+## Experience
+
+### MQL5 Freelance Programming
+
+Self-employed · Irvine, CA · Jan–Sep 2025 · 28 hours per week
+
+- Programmed forex Expert Advisors as a freelancer on the MQL5 website.
+- Analyzed client strategies and requirements for automated Expert Advisors.
+- Created custom indicators and scripts for trading platforms.
+
+### Python Freelancing
+
+Self-employed · Irvine, CA · Feb 2021–Jun 2025 · 10 hours per week
+
+- Built Python applications and scripts to automate business processes.
+- Translated client requirements into working solutions and processed data to reduce manual entry.
+- Created web scraping tools for market research; debugged existing code.
+
+## Technical skills
+
+Python · MQL5 · SQL · Data analysis · Automation · Software development · Microsoft Office Suite · Database management systems
+
+## Education and languages
+
+American Military University, Charles Town, WV · Intelligence Studies coursework · Some college, no degree
+
+English and Persian · Advanced speaking, writing, and reading
+
+## Additional qualifications
+
+Analytical problem solving · Written and verbal communication · Independent remote work · Managing multiple priorities
+
+## RODRADIO / MetaTrader Cloud
+
+Designed and integrated the RODRADIO / MetaTrader Cloud project. The browser-based MetaTrader 5 workspace brings charting, order entry, strategy backtesting, and code editing together.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/login-flow.png"><img src="assets/login-flow.png" alt="MT6 broker connection screen" width="1200"></picture>
+
+### Market workspace
+
+- **Charting:** Candles, Heikin-Ashi, line and area views; six timeframes, indicators, drawing tools, and up to four charts.
+- **Pattern scan:** God View searches historical indicator patterns and marks selected findings on the chart.
+- **Order entry:** Market Buy and Sell, lot size, stop and target inputs, cost previews, and one-click mode.
+- **Trade book:** Positions, pending orders, and history with partial close, close-all actions, edits, and CSV export.
+
+### Market intelligence
+
+- **Price Scanner:** Live streams for up to 60 instruments, with rule filters and six presets.
+- **Market Watch:** A live watchlist with stale-price warnings and direct chart navigation.
+- **Price alerts:** Bid or ask level alerts, once or repeating, while the browser is open.
+- **News and broker mail:** Searchable headline feed, broker inbox, unread counts, and arrival notices.
+
+### Build and test
+
+- **Dashboard:** Equity, balance, margin, daily summary, risk snapshot, equity history, and recent jobs.
+- **Strategy Lab:** JavaScript strategy backtests with broker history, deposit, leverage, spread, and fill controls.
+- **Code editor:** Browser file explorer, syntax checks, backtest actions, and continuous strategy deployment.
+- **ROD assistant:** Chat, saved conversations, and account-aware tools, with actions governed by client settings.
+
+### Access and control
+
+- **Scheduled monitoring:** Online-session modes for observation, position management, and authorised automation.
+- **Accounts and security:** Sign-in, passkeys, authenticator codes, key files, sessions, and organisations.
+- **Broker Vault:** Saved broker connections and primary account selection.
+- **Phone workspace:** Touch-friendly trade sheet, position cards, navigation drawer, gestures, code, and chat.
 
 <details>
 <summary>Complete RODRADIO platform and RODV6 guide — 274 pages</summary>
