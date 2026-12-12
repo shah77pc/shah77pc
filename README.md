@@ -1,5 +1,5 @@
 <div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/resume-numbered.png"><img src="assets/resume-numbered.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/resume-aligned.png"><img src="assets/resume-aligned.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-intro-numbered.png"><img src="assets/project-intro-numbered.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/login-cards.png"><img src="assets/login-cards.png" alt="Transparent MT6 Connect broker layout with large amber 6" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-1-cards.png"><img src="assets/capabilities-1-cards.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
