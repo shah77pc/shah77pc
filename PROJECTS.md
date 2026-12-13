@@ -60,7 +60,7 @@ Python tools for comparing word stress and syllable patterns, finding words for 
 
 ## [Calculator Expression Parser](https://github.com/shah77pc/calculator-expression-parser)
 
-A browser calculator with a hand-written recursive-descent arithmetic parser, keyboard and keypad controls, accessible result output, and 13 expression tests. Its README includes a screenshot of the running interface.
+A browser calculator with a hand-written recursive-descent arithmetic parser, keyboard and keypad controls, accessible result output, and 13 expression tests. Its README includes a screenshot of the running interface. [Try the live demo](https://shah77pc.github.io/calculator-expression-parser/).
 
 ## [Roost Rental Marketplace](https://github.com/shah77pc/roost-rental-marketplace)
 
