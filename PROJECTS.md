@@ -62,4 +62,8 @@ Python tools for comparing word stress and syllable patterns, finding words for 
 
 A browser calculator with a hand-written recursive-descent arithmetic parser, keyboard and keypad controls, accessible result output, and 13 expression tests. Its README includes a screenshot of the running interface.
 
+## [Roost Rental Marketplace](https://github.com/shah77pc/roost-rental-marketplace)
+
+A Node.js and SQLite vacation-rental demo with search, booking, trips, reviews, wishlists, and host tools. It includes a real local home screenshot, fictional seed data, and 11 API tests. The demo server binds to loopback by default.
+
 [Starred repository references](STARRED.md)
