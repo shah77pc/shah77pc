@@ -58,4 +58,8 @@ A local browser monitor for UltraAgent workspaces. It displays worker availabili
 
 Python tools for comparing word stress and syllable patterns, finding words for a beat pattern, and testing constrained lyric phrasings. They read a separately supplied pronunciation dictionary and write text and JSON reports.
 
+## [Calculator Expression Parser](https://github.com/shah77pc/calculator-expression-parser)
+
+A browser calculator with a hand-written recursive-descent arithmetic parser, keyboard and keypad controls, accessible result output, and 13 expression tests. Its README includes a screenshot of the running interface.
+
 [Starred repository references](STARRED.md)
