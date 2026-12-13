@@ -58,4 +58,8 @@ An experimental workflow for proposing mathematical procedures and checking them
 
 A local browser monitor for UltraAgent workspaces. It displays worker availability, activity, room messages, tool output, and file-edit claims through HTTP snapshots and WebSocket updates. The repository includes a real empty-workspace screenshot and local server tests.
 
+## [Word Rhythm Discovery](https://github.com/shah77pc/word-rhythm-discovery)
+
+Python tools for comparing word stress and syllable patterns, finding words for a beat pattern, and testing constrained lyric phrasings. They read a separately supplied pronunciation dictionary and write text and JSON reports.
+
 [Starred repository references](STARRED.md)
