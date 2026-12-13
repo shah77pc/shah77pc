@@ -49,3 +49,5 @@ A Python command-line inspector for Windows Portable Executable files. It report
 ## [Windows Kernel Startup Audit](https://github.com/shah77pc/windows-kernel-startup-audit)
 
 A PowerShell and C# toolkit for live and offline Windows startup evidence. It inventories configured drivers, loaded kernel images, selected events, offline registry control sets, EFI files, and BCD data, then writes local evidence reports. The repository also includes WinPE media helpers and synthetic tests.
+
+[Starred repository references](STARRED.md)
