@@ -1,11 +1,11 @@
 <div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/resume-soft.png"><img src="assets/resume-ink.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-intro-soft.png"><img src="assets/project-intro-ink.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/resume-soft.png"><img src="assets/resume-soft.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-intro-soft.png"><img src="assets/project-intro-soft.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/login-soft.png"><img src="assets/login-soft.png" alt="Transparent MT6 Connect broker layout with large amber 6" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-1-soft.png"><img src="assets/capabilities-1-ink.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-2-soft.png"><img src="assets/capabilities-2-ink.png" alt="RODRADIO MT6 capabilities 2 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-3-soft.png"><img src="assets/capabilities-3-ink.png" alt="RODRADIO MT6 capabilities 3 of 4" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-4-soft.png"><img src="assets/capabilities-4-ink.png" alt="RODRADIO MT6 capabilities 4 of 4" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-1-soft.png"><img src="assets/capabilities-1-soft.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-2-soft.png"><img src="assets/capabilities-2-soft.png" alt="RODRADIO MT6 capabilities 2 of 4" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-3-soft.png"><img src="assets/capabilities-3-soft.png" alt="RODRADIO MT6 capabilities 3 of 4" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/capabilities-4-soft.png"><img src="assets/capabilities-4-soft.png" alt="RODRADIO MT6 capabilities 4 of 4" width="1200" align="left"></picture>
 <br clear="all">
 </div>
 
