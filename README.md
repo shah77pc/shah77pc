@@ -1,5 +1,6 @@
 <div>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/resume-soft.png"><img src="assets/black/resume-soft.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
+<a href="PROJECTS.md"><img src="assets/black/profile-projects.png" alt="Selected software projects with links to detailed descriptions" width="1200" align="left"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/project-intro-no6.png"><img src="assets/black/project-intro-no6.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/login-soft.png"><img src="assets/black/login-soft.png" alt="RODRADIO MT6 broker login layout with large amber 6" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/capabilities-1-soft.png"><img src="assets/black/capabilities-1-soft.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
