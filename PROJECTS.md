@@ -33,3 +33,15 @@ A command-line audio remix pipeline for four separated WAV tracks. It gates drum
 ## [StemTrain](https://github.com/shah77pc/stemtrain)
 
 An experimental audio tool that cuts separate song tracks into reusable clips, records their timing, rebuilds a mix, and swaps selected sounds. A separate module explores drum-hit timing with a small Transformer and renders patterns using a supplied kit. The repository includes a synthetic demo and verification script.
+
+## [UltraAgent C++](https://github.com/shah77pc/ultraagent-cpp)
+
+A Windows terminal interface for agent conversations with a native prompt composer, workspace history, local HTTP and server-sent event streaming, and coordination modules. The repository documents the local service protocol and eight CTest targets.
+
+## [Endpoint Watch](https://github.com/shah77pc/endpoint-watch)
+
+A Windows PowerShell endpoint triage tool that inventories accessible processes and modules, checks Authenticode status, reads selected hook configuration, and compares selected `ntdll.dll` entry bytes. It emits structured findings and optional local JSON Lines reports.
+
+## [ROD OS PE Inspector](https://github.com/shah77pc/rod-os-pe-inspector)
+
+A Python command-line inspector for Windows Portable Executable files. It reports headers, sections, and imports, validates file bounds, and handles malformed inputs with concise errors. The repository includes focused tests and documents the planned loader and kernel work separately.
