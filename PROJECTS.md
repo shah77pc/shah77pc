@@ -50,4 +50,12 @@ A Python command-line inspector for Windows Portable Executable files. It report
 
 A PowerShell and C# toolkit for live and offline Windows startup evidence. It inventories configured drivers, loaded kernel images, selected events, offline registry control sets, EFI files, and BCD data, then writes local evidence reports. The repository also includes WinPE media helpers and synthetic tests.
 
+## [Beast Math Discovery](https://github.com/shah77pc/beast-math-discovery)
+
+An experimental workflow for proposing mathematical procedures and checking them with Z3. It validates proposal schemas, searches for counterexamples, replays admitted procedures, and saves reports. The separate Collatz route records finite trajectory checks and current coverage.
+
+## [UltraAgent Dashboard](https://github.com/shah77pc/ultraagent-dashboard)
+
+A local browser monitor for UltraAgent workspaces. It displays worker availability, activity, room messages, tool output, and file-edit claims through HTTP snapshots and WebSocket updates. The repository includes a real empty-workspace screenshot and local server tests.
+
 [Starred repository references](STARRED.md)
