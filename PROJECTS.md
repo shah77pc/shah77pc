@@ -66,4 +66,8 @@ A browser calculator with a hand-written recursive-descent arithmetic parser, ke
 
 A Node.js and SQLite vacation-rental demo with search, booking, trips, reviews, wishlists, and host tools. It includes a real local home screenshot, fictional seed data, and 11 API tests. The demo server binds to loopback by default.
 
+## [CrossBorder Flutter Design](https://github.com/shah77pc/crossborder-flutter-design)
+
+A bilingual English and Spanish Flutter component library with themes, formatting, interaction helpers, and reusable inputs, navigation, messaging, and border-crossing presentation components. Analysis and 41 foundation tests pass; bundled fonts retain their OFL notices.
+
 [Starred repository references](STARRED.md)
