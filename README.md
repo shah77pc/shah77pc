@@ -1,7 +1,7 @@
 <div>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/resume-soft.png"><img src="assets/black/resume-soft.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/project-intro-soft.png"><img src="assets/black/project-intro-soft.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/login-soft.png"><img src="assets/black/login-soft.png" alt="Transparent MT6 Connect broker layout with large amber 6" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/project-intro-no6.png"><img src="assets/black/project-intro-no6.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/login-soft.png"><img src="assets/black/login-soft.png" alt="RODRADIO MT6 broker login layout with large amber 6" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/capabilities-1-soft.png"><img src="assets/black/capabilities-1-soft.png" alt="RODRADIO MT6 capabilities 1 of 4" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/capabilities-2-soft.png"><img src="assets/black/capabilities-2-soft.png" alt="RODRADIO MT6 capabilities 2 of 4" width="1200" align="left"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/capabilities-3-soft.png"><img src="assets/black/capabilities-3-soft.png" alt="RODRADIO MT6 capabilities 3 of 4" width="1200" align="left"></picture>
