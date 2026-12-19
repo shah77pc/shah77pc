@@ -9,7 +9,9 @@ Freelance developer building Python applications and automation, working with SQ
 - [CrossBorder Flutter Design](https://github.com/shah77pc/crossborder-flutter-design) — bilingual Flutter design system.
 - [StemTrain](https://github.com/shah77pc/stemtrain) — experimental Python audio arrangement project.
 
-<div>
+<details>
+  <summary>Visual portfolio and project overview</summary>
+  <div>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/resume-soft.png"><img src="assets/black/resume-soft.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
 <a href="PROJECTS.md"><img src="assets/black/profile-projects.png" alt="Selected software projects with links to detailed descriptions" width="1200" align="left"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/project-intro-no6.png"><img src="assets/black/project-intro-no6.png" alt="RODRADIO MT6 project overview" width="1200" align="left"></picture>
@@ -20,7 +22,7 @@ Freelance developer building Python applications and automation, working with SQ
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/capabilities-4-soft.png"><img src="assets/black/capabilities-4-soft.png" alt="RODRADIO MT6 capabilities 4 of 4" width="1200" align="left"></picture>
 <br clear="all">
 </div>
-
+</details>
 <details>
 <summary>Complete RODRADIO platform and RODV6 guide — 274 pages</summary>
 <div>
