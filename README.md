@@ -1,3 +1,14 @@
+# Shahryar Yeganeh Hajahmadi
+
+Freelance developer building Python applications and automation, working with SQL, and developing MQL5 trading tools. I designed and integrated RODRADIO / MetaTrader Cloud.
+
+## Selected projects
+
+- [StayNest](https://github.com/shah77pc/StayNest) — Python and SQLite vacation-rental demo.
+- [Roost](https://github.com/shah77pc/roost-rental-marketplace) — Node.js and SQLite vacation-rental prototype.
+- [CrossBorder Flutter Design](https://github.com/shah77pc/crossborder-flutter-design) — bilingual Flutter design system.
+- [StemTrain](https://github.com/shah77pc/stemtrain) — experimental Python audio arrangement project.
+
 <div>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/black/resume-soft.png"><img src="assets/black/resume-soft.png" alt="Shahryar Yeganeh Hajahmadi résumé" width="1200" align="left"></picture>
 <a href="PROJECTS.md"><img src="assets/black/profile-projects.png" alt="Selected software projects with links to detailed descriptions" width="1200" align="left"></a>
