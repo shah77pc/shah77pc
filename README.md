@@ -8,6 +8,7 @@ Freelance developer building Python applications and automation, working with SQ
 - [Roost](https://github.com/shah77pc/roost-rental-marketplace) — Node.js and SQLite vacation-rental prototype.
 - [CrossBorder Flutter Design](https://github.com/shah77pc/crossborder-flutter-design) — bilingual Flutter design system.
 - [StemTrain](https://github.com/shah77pc/stemtrain) — experimental Python audio arrangement project.
+- [UltraAgent C++](https://github.com/shah77pc/ultraagent-cpp) and [Dashboard](https://github.com/shah77pc/ultraagent-dashboard) — Windows terminal sample and local workspace monitor.
 
 <details>
   <summary>Visual portfolio and project overview</summary>
