@@ -16,6 +16,12 @@ Neurocore is my exploration of local learning rules in a Python spiking neural c
 
 I wanted to explore character-sequence learning through local reward-modulated plasticity. BrainGPT is a NumPy prototype of discrete spiking populations, recurrent memory, a reward critic and optional replay. Three synthetic tests passed; the toy demo does not establish competitive performance or generalization.
 
+### [Voltage Brain](https://github.com/shah77pc/voltage-brain)
+
+This educational simulator explores leaky integrate-and-fire membrane voltage, threshold spikes, refractory dynamics and synthetic word associations. It includes actual computed traces with seven simulated spike events; the association model is illustrative, not biological language validation.
+
+[Computed voltage and spike trace](https://github.com/shah77pc/voltage-brain/blob/5ea65670ad6e999a14c9fa01175567794f92fac8/docs/voltage-trace.svg)
+
 ### [Grimoire LM](https://github.com/shah77pc/grimoire-lm)
 
 I experimented with byte-level next-token language models in Python and PyTorch, comparing dense and shared causal-attention and state-space approaches with seeded corpus preparation, training, validation and sampling.
