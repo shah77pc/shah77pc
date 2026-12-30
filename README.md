@@ -6,6 +6,8 @@ I build Python automation, developer tools, Flutter and Dart applications, and e
 
 I like building software that makes complex work easier to understand, test, and maintain. These are some of the projects I have been working on, with source code and demo material where available.
 
+Start with the first three projects for a quick look at my developer tooling, Python analysis, and product prototyping. Each repository describes its demo and validation scope.
+
 - [Ultimate IDE](https://github.com/shah77pc/ultimate-ide) — I built a Flutter editor with a shared workspace and live updates as files change. [Demo screenshot](https://github.com/shah77pc/ultimate-ide/blob/main/assets/ide-sample-workspace.png).
 - [ValueTracer](https://github.com/shah77pc/valuetracer) — I built a Python tool for inspecting the observed dependencies behind a calculation and exploring them in an offline HTML report. [Synthetic invoice screenshot](https://github.com/shah77pc/valuetracer/blob/main/demo/invoice-demo.png).
 - [Wall Street Rides](https://github.com/shah77pc/wall-street-rides) — I built a Flutter and FastAPI mobility and delivery prototype with eight role interfaces, synthetic data, and simulated payments. [Rider demo screenshot](https://github.com/shah77pc/wall-street-rides/blob/e3a476f2f11bc3992f97c996f9f1ff02a3de5fad/docs/screenshots/rider-services.png).
