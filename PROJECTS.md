@@ -4,19 +4,19 @@ I build software across developer tooling, Python automation, Flutter and Dart a
 
 ## [Ultimate IDE](https://github.com/shah77pc/ultimate-ide)
 
-I built a collaborative Flutter/Dart coding workspace with synchronized editing, syntax highlighting, file navigation, and an agent activity panel.
+Ultimate IDE grew out of my interest in making collaborative coding predictable. The Flutter/Dart workspace combines synchronized editing, syntax highlighting, file navigation, and an agent activity panel.
 
 ![Ultimate IDE demo](https://raw.githubusercontent.com/shah77pc/ultimate-ide/1e3f2eb336bc64ad766412f5cb12c274d8f93097/assets/ide-sample-workspace.png)
 
 ## [ValueTracer](https://github.com/shah77pc/valuetracer)
 
-I built a dependency-free Python debugger that traces calculations to their observed inputs and source lines. It generates interactive offline HTML reports and JSON exports. The screenshot demonstrates a synthetic invoice calculation.
+When a calculation produces an unexpected result, I want to know where the number came from. ValueTracer is my dependency-free Python debugger for tracing calculations to observed inputs and source lines. It generates interactive offline HTML reports and JSON exports. The screenshot demonstrates a synthetic invoice calculation.
 
 ![ValueTracer synthetic invoice demo](https://raw.githubusercontent.com/shah77pc/valuetracer/e6b5af154cb01b93b47511cf2a85734684479762/demo/invoice-demo.png)
 
 ## [Wall Street Rides](https://github.com/shah77pc/wall-street-rides)
 
-I built a multi-role mobility and delivery prototype using Flutter, Dart, FastAPI, Python and SQLite, with separate rider, driver, courier, merchant and operations interfaces. Its demo accounts are synthetic and payments are simulated. The backend passed 52 tests in the release review.
+Wall Street Rides explores how one mobility and delivery platform can serve different roles. My prototype uses Flutter, Dart, FastAPI, Python and SQLite, with separate rider, driver, courier, merchant and operations interfaces. Its demo accounts are synthetic and payments are simulated. The backend passed 52 tests in the release review.
 
 ![Wall Street Rides rider demo](https://raw.githubusercontent.com/shah77pc/wall-street-rides/e3a476f2f11bc3992f97c996f9f1ff02a3de5fad/docs/screenshots/rider-services.png)
 
@@ -27,6 +27,12 @@ I experimented with byte-level next-token language models in Python and PyTorch,
 ## [External-Memory Micro-Core](https://github.com/shah77pc/external-memory-micro-core)
 
 I explored external fact retrieval with a Python/PyTorch research prototype and compared real memory with shuffled-memory baselines. This is experimental research, not a production model.
+
+## [Neurocore](https://github.com/shah77pc/neurocore)
+
+Neurocore is my exploration of local learning rules in a Python spiking neural circuit, using NumPy and Numba. The archived MNIST visualization shows 400 learned receptive fields; it is not a benchmark or accuracy claim. Seven unit tests are defined, and syntax checks passed; the dependency-based test run was not completed.
+
+![Neurocore learned receptive fields](https://raw.githubusercontent.com/shah77pc/neurocore/0e1e8a92a19425bf6c6efb01228193373331d40b/learned_fields.png)
 
 ## Additional software projects
 
