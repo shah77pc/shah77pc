@@ -1,6 +1,6 @@
 # Shahryar Yeganeh Hajahmadi
 
-Freelance developer building Python applications and automation, working with SQL, and developing MQL5 trading tools. I designed and integrated RODRADIO / MetaTrader Cloud.
+I build Python automation, developer tools, Flutter and Dart applications, and experimental AI systems. I lead Wall Street Global Corp and enjoy making complex workflows more understandable, testable, and usable.
 
 ## Current engineering portfolio
 
@@ -8,16 +8,18 @@ I like building software that makes complex work easier to understand, test, and
 
 - [Ultimate IDE](https://github.com/shah77pc/ultimate-ide) — I built a Flutter editor with a shared workspace and live updates as files change. [Demo screenshot](https://github.com/shah77pc/ultimate-ide/blob/main/assets/ide-sample-workspace.png).
 - [ValueTracer](https://github.com/shah77pc/valuetracer) — I built a Python tool for inspecting the observed dependencies behind a calculation and exploring them in an offline HTML report. [Synthetic invoice screenshot](https://github.com/shah77pc/valuetracer/blob/main/demo/invoice-demo.png).
-- [Grimoire](https://github.com/shah77pc/grimoire-lm) — I experimented with byte-level next-token models in PyTorch, comparing attention and state-space variants.
+- [Wall Street Rides](https://github.com/shah77pc/wall-street-rides) — I built a Flutter and FastAPI mobility and delivery prototype with eight role interfaces, synthetic data, and simulated payments. [Rider demo screenshot](https://github.com/shah77pc/wall-street-rides/blob/e3a476f2f11bc3992f97c996f9f1ff02a3de5fad/docs/screenshots/rider-services.png).
+- [Grimoire LM](https://github.com/shah77pc/grimoire-lm) — I experimented with byte-level next-token models in PyTorch, comparing attention and state-space variants.
+- [External-Memory Micro-Core](https://github.com/shah77pc/external-memory-micro-core) — I explored external fact retrieval and shuffled-memory comparisons in an experimental PyTorch model.
 - [Wall Street Flutter Design and Core](https://github.com/shah77pc/wall-street-flutter-packages) — I separated reusable Flutter components from Dart application logic. [Synthetic storefront screenshot](https://github.com/shah77pc/wall-street-flutter-packages/blob/main/assets/commerce-showcase.png).
 - [NextGen Server-Driven UI](https://github.com/shah77pc/nextgen-server-driven-ui) — I built a local prototype that sends scene updates from a Node.js server to Flutter.
 - [Continues MCP](https://github.com/shah77pc/continues-mcp) — I built a Dart integration for coordinating changes in a shared editor.
 - [Roost](https://github.com/shah77pc/roost-rental-marketplace) — I implemented a rental marketplace prototype with Node.js, Express, and SQLite, including reservation and host workflows. The demo uses fictional listings.
 
-## Selected projects
+[View my full selected software project index](PROJECTS.md).
 
-- [StayNest](https://github.com/shah77pc/StayNest) — Python and SQLite vacation-rental demo.
-- [Roost](https://github.com/shah77pc/roost-rental-marketplace) — Node.js and SQLite vacation-rental prototype.
+## More projects
+
 - [CrossBorder Flutter Design](https://github.com/shah77pc/crossborder-flutter-design) — bilingual Flutter design system.
 - [StemTrain](https://github.com/shah77pc/stemtrain) — experimental Python audio arrangement project.
 - [UltraAgent C++](https://github.com/shah77pc/ultraagent-cpp) and [Dashboard](https://github.com/shah77pc/ultraagent-dashboard) — Windows terminal sample and local workspace monitor.
