@@ -2,6 +2,18 @@
 
 Freelance developer building Python applications and automation, working with SQL, and developing MQL5 trading tools. I designed and integrated RODRADIO / MetaTrader Cloud.
 
+## Current engineering portfolio
+
+I like building software that makes complex work easier to understand, test, and maintain. These are some of the projects I have been working on, with source code and demo material where available.
+
+- [Ultimate IDE](https://github.com/shah77pc/ultimate-ide) — I built a Flutter editor with a shared workspace and live updates as files change. [Demo screenshot](https://github.com/shah77pc/ultimate-ide/blob/main/assets/ide-sample-workspace.png).
+- [ValueTracer](https://github.com/shah77pc/valuetracer) — I built a Python tool for inspecting the observed dependencies behind a calculation and exploring them in an offline HTML report. [Synthetic invoice screenshot](https://github.com/shah77pc/valuetracer/blob/main/demo/invoice-demo.png).
+- [Grimoire](https://github.com/shah77pc/grimoire-lm) — I experimented with byte-level next-token models in PyTorch, comparing attention and state-space variants.
+- [Wall Street Flutter Design and Core](https://github.com/shah77pc/wall-street-flutter-packages) — I separated reusable Flutter components from Dart application logic. [Synthetic storefront screenshot](https://github.com/shah77pc/wall-street-flutter-packages/blob/main/assets/commerce-showcase.png).
+- [NextGen Server-Driven UI](https://github.com/shah77pc/nextgen-server-driven-ui) — I built a local prototype that sends scene updates from a Node.js server to Flutter.
+- [Continues MCP](https://github.com/shah77pc/continues-mcp) — I built a Dart integration for coordinating changes in a shared editor.
+- [Roost](https://github.com/shah77pc/roost-rental-marketplace) — I implemented a rental marketplace prototype with Node.js, Express, and SQLite, including reservation and host workflows. The demo uses fictional listings.
+
 ## Selected projects
 
 - [StayNest](https://github.com/shah77pc/StayNest) — Python and SQLite vacation-rental demo.
