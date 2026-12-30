@@ -34,6 +34,10 @@ Neurocore is my exploration of local learning rules in a Python spiking neural c
 
 ![Neurocore learned receptive fields](https://raw.githubusercontent.com/shah77pc/neurocore/0e1e8a92a19425bf6c6efb01228193373331d40b/learned_fields.png)
 
+## [Schur Certificate Verifier](https://github.com/shah77pc/schur-certificate-verifier)
+
+To make finite coloring proofs independently inspectable, I wrote a dependency-free Python checker that validates supplied witnesses, reconstructs logical constraints and replays RUP proof steps. The source-only release includes four passing synthetic tests, not research certificates or claims of new mathematical thresholds.
+
 ## Additional software projects
 
 ### [Wall Street Flutter Design and Core](https://github.com/shah77pc/wall-street-flutter-packages)
