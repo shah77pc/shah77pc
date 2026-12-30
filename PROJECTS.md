@@ -2,39 +2,51 @@
 
 I build software across developer tooling, Python automation, Flutter and Dart applications, and experimental machine learning. These are selected public projects with source, documented limitations, and genuine demo images where available.
 
-## [Ultimate IDE](https://github.com/shah77pc/ultimate-ide)
+## Independent neural and AI research
+
+### [Neurocore](https://github.com/shah77pc/neurocore)
+
+Neurocore is my exploration of local learning rules in a Python spiking neural circuit, using NumPy and Numba. The archived MNIST visualization shows 400 learned receptive fields; it is not a benchmark or accuracy claim. Eight unit tests passed in a reproducible environment. A 792-trial synthetic STDP sweep checked numerical consistency against the analytic update rule; it is not evidence of biological validity.
+
+![Neurocore learned receptive fields](https://raw.githubusercontent.com/shah77pc/neurocore/0e1e8a92a19425bf6c6efb01228193373331d40b/learned_fields.png)
+
+![Neurocore measured synthetic STDP consistency](https://raw.githubusercontent.com/shah77pc/neurocore/86f45fa37094237b864713333b2f27ac6349cdef/docs/stdp-robustness.png)
+
+### [BrainGPT](https://github.com/shah77pc/braingpt)
+
+I wanted to explore character-sequence learning through local reward-modulated plasticity. BrainGPT is a NumPy prototype of discrete spiking populations, recurrent memory, a reward critic and optional replay. Three synthetic tests passed; the toy demo does not establish competitive performance or generalization.
+
+### [Grimoire LM](https://github.com/shah77pc/grimoire-lm)
+
+I experimented with byte-level next-token language models in Python and PyTorch, comparing dense and shared causal-attention and state-space approaches with seeded corpus preparation, training, validation and sampling.
+
+### [External-Memory Micro-Core](https://github.com/shah77pc/external-memory-micro-core)
+
+I explored external fact retrieval with a Python/PyTorch research prototype and compared real memory with shuffled-memory baselines. This is experimental research, not a production model.
+
+## Product engineering and design systems
+
+### [Wall Street Rides](https://github.com/shah77pc/wall-street-rides)
+
+Wall Street Rides explores how one mobility and delivery platform can serve different roles. My prototype uses Flutter, Dart, FastAPI, Python and SQLite, with separate rider, driver, courier, merchant and operations interfaces. Its demo accounts are synthetic and payments are simulated. The backend passed 52 tests in the release review.
+
+## Developer tools and automation
+
+### [Ultimate IDE](https://github.com/shah77pc/ultimate-ide)
 
 Ultimate IDE grew out of my interest in making collaborative coding predictable. The Flutter/Dart workspace combines synchronized editing, syntax highlighting, file navigation, and an agent activity panel.
 
 ![Ultimate IDE demo](https://raw.githubusercontent.com/shah77pc/ultimate-ide/1e3f2eb336bc64ad766412f5cb12c274d8f93097/assets/ide-sample-workspace.png)
 
-## [ValueTracer](https://github.com/shah77pc/valuetracer)
+### [ValueTracer](https://github.com/shah77pc/valuetracer)
 
 When a calculation produces an unexpected result, I want to know where the number came from. ValueTracer is my dependency-free Python debugger for tracing calculations to observed inputs and source lines. It generates interactive offline HTML reports and JSON exports. The screenshot demonstrates a synthetic invoice calculation.
 
 ![ValueTracer synthetic invoice demo](https://raw.githubusercontent.com/shah77pc/valuetracer/e6b5af154cb01b93b47511cf2a85734684479762/demo/invoice-demo.png)
 
-## [Wall Street Rides](https://github.com/shah77pc/wall-street-rides)
+## Other computational research
 
-Wall Street Rides explores how one mobility and delivery platform can serve different roles. My prototype uses Flutter, Dart, FastAPI, Python and SQLite, with separate rider, driver, courier, merchant and operations interfaces. Its demo accounts are synthetic and payments are simulated. The backend passed 52 tests in the release review.
-
-![Wall Street Rides rider demo](https://raw.githubusercontent.com/shah77pc/wall-street-rides/e3a476f2f11bc3992f97c996f9f1ff02a3de5fad/docs/screenshots/rider-services.png)
-
-## [Grimoire LM](https://github.com/shah77pc/grimoire-lm)
-
-I experimented with byte-level next-token language models in Python and PyTorch, comparing dense and shared causal-attention and state-space approaches with seeded corpus preparation, training, validation and sampling.
-
-## [External-Memory Micro-Core](https://github.com/shah77pc/external-memory-micro-core)
-
-I explored external fact retrieval with a Python/PyTorch research prototype and compared real memory with shuffled-memory baselines. This is experimental research, not a production model.
-
-## [Neurocore](https://github.com/shah77pc/neurocore)
-
-Neurocore is my exploration of local learning rules in a Python spiking neural circuit, using NumPy and Numba. The archived MNIST visualization shows 400 learned receptive fields; it is not a benchmark or accuracy claim. Seven unit tests are defined, and syntax checks passed; the dependency-based test run was not completed.
-
-![Neurocore learned receptive fields](https://raw.githubusercontent.com/shah77pc/neurocore/0e1e8a92a19425bf6c6efb01228193373331d40b/learned_fields.png)
-
-## [Schur Certificate Verifier](https://github.com/shah77pc/schur-certificate-verifier)
+### [Schur Certificate Verifier](https://github.com/shah77pc/schur-certificate-verifier)
 
 To make finite coloring proofs independently inspectable, I wrote a dependency-free Python checker that validates supplied witnesses, reconstructs logical constraints and replays RUP proof steps. The source-only release includes four passing synthetic tests, not research certificates or claims of new mathematical thresholds.
 
